@@ -70,10 +70,14 @@ npx expo start
 
 Ung dung gom cac man hinh:
 
-- Man hinh danh sach ghi chu.
-- Man hinh them ghi chu.
-- Man hinh chi tiet ghi chu.
-- Man hinh chinh sua ghi chu.
+- Man hinh danh sach ghi chu.<img width="1592" height="716" alt="image" src="https://github.com/user-attachments/assets/ed7e7981-aee6-4455-8760-792d827231ec" />
+
+- Man hinh them ghi chu.<img width="1600" height="638" alt="image" src="https://github.com/user-attachments/assets/47dff51b-6120-440e-99cc-d3524b5412b9" />
+
+- Man hinh chi tiet ghi chu.<img width="1600" height="728" alt="image" src="https://github.com/user-attachments/assets/261e67e7-9dd2-4101-9fb7-99d4f9f3a1d7" />
+
+- Man hinh chinh sua ghi chu.<img width="1597" height="637" alt="image" src="https://github.com/user-attachments/assets/e259cd8f-eef6-4520-bf62-7f5f8954b410" />
+
 
 ## 7. Ket luan
 
